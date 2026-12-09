@@ -1,63 +1,21 @@
-vless://11111111-1111-4111-8111-111111111101@de01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=de01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20karing
-trojan://SamplePass02@us01.example.org:8443?security=tls&sni=us01.example.org&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://11111111-1111-4111-8111-111111111103@nl01.example.org:443?security=tls&fp=&type=grpc&serviceName=grpc&packetEncoding=xudp&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@gb01.example.org:8388#%F0%9F%87%AC%F0%9F%87%A7%20karing
-vless://11111111-1111-4111-8111-111111111105@fr01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=fr01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20karing
-trojan://SamplePass06@ca01.example.org:443?security=tls&sni=ca01.example.org&fp=&type=ws&path=/tr#%F0%9F%87%A8%F0%9F%87%A6%20karing
-vless://11111111-1111-4111-8111-111111111107@fi01.example.org:443?security=tls&fp=&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%AB%F0%9F%87%AE%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@se01.example.org:8388#%F0%9F%87%B8%F0%9F%87%AA%20karing
-vless://11111111-1111-4111-8111-111111111109@ch01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=ch01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%AD%20karing
-trojan://SamplePass10@jp01.example.org:8443?security=tls&sni=jp01.example.org&fp=&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20karing
-vless://11111111-1111-4111-8111-111111111111@sg01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=sg01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%B8%F0%9F%87%AC%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@ae01.example.org:8388#%F0%9F%87%A6%F0%9F%87%AA%20karing
-vless://11111111-1111-4111-8111-111111111113@tr01.example.org:443?security=tls&fp=&type=grpc&serviceName=grpc&packetEncoding=xudp&encryption=none#%F0%9F%87%B9%F0%9F%87%B7%20karing
-trojan://SamplePass14@es01.example.org:443?security=tls&sni=es01.example.org&fp=&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20karing
-vless://11111111-1111-4111-8111-111111111115@it01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=it01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@pl01.example.org:8388#%F0%9F%87%B5%F0%9F%87%B1%20karing
-vless://11111111-1111-4111-8111-111111111117@at01.example.org:443?security=tls&fp=&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%B9%20karing
-trojan://SamplePass18@no01.example.org:8443?security=tls&sni=no01.example.org&fp=&type=tcp#%F0%9F%87%B3%F0%9F%87%B4%20karing
-vless://11111111-1111-4111-8111-111111111119@dk01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=dk01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%B0%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@ie01.example.org:8388#%F0%9F%87%AE%F0%9F%87%AA%20karing
-vless://11111111-1111-4111-8111-111111111121@be01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=be01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%A7%F0%9F%87%AA%20karing
-trojan://SamplePass22@au01.example.org:443?security=tls&sni=au01.example.org&fp=&type=ws&path=/tr#%F0%9F%87%A6%F0%9F%87%BA%20karing
-vless://11111111-1111-4111-8111-111111111123@kr01.example.org:443?security=tls&fp=&type=grpc&serviceName=grpc&packetEncoding=xudp&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@in01.example.org:8388#%F0%9F%87%AE%F0%9F%87%B3%20karing
-vless://11111111-1111-4111-8111-111111111125@br01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=br01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%A7%F0%9F%87%B7%20karing
-trojan://SamplePass26@za01.example.org:8443?security=tls&sni=za01.example.org&fp=&type=tcp#%F0%9F%87%BF%F0%9F%87%A6%20karing
-vless://11111111-1111-4111-8111-111111111127@ro01.example.org:443?security=tls&fp=&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20karing
-ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@cz01.example.org:8388#%F0%9F%87%A8%F0%9F%87%BF%20karing
-vless://11111111-1111-4111-8111-111111111129@hu01.example.org:443?security=tls&fp=&type=ws&path=/ws&host=hu01.example.org&packetEncoding=xudp&encryption=none#%F0%9F%87%AD%F0%9F%87%BA%20karing
-trojan://SamplePass30@pt01.example.org:443?security=tls&sni=pt01.example.org&fp=&type=tcp#%F0%9F%87%B5%F0%9F%87%B9%20karing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?security=tls&sni=site.check-looks.space&fp=ios&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.168:443?security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@38.91.107.49:18000?global_padding=true&authenticated_length=false&encryption=auto&security=none&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@38.110.1.246:18000?global_padding=true&authenticated_length=false&encryption=auto&security=none&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@84.17.41.2:18000?global_padding=true&authenticated_length=false&encryption=auto&security=none&sni=84.17.41.2&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8%20karing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#%F0%9F%87%B3%F0%9F%87%B1%20karing
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?security=tls&sni=res.plumstatic.com&fp=&type=ws&path=/ws&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20karing
-vmess://d4603cc2-e0ee-4651-83f5-1db5b7168177@129.146.143.80:48111?global_padding=true&authenticated_length=false&encryption=auto&security=none&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@169.197.142.22:18000?global_padding=true&authenticated_length=false&encryption=auto&security=none&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vmess://f8c8dc3d-0d37-46b0-8b34-a7232882fcfe@169.197.142.22:18000?global_padding=true&authenticated_length=false&encryption=auto&security=none&fp=&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&sni=fuck.rkn&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#%F0%9F%87%B3%F0%9F%87%B1%20karing
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
-vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?security=tls&sni=ip.sb&fp=&type=ws&path=/&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20karing
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20karing
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20karing
-vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?security=none&fp=&type=ws&path=/WEbSOCKLET&host=gery.dimoby.ir&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20karing
-vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?security=none&fp=&type=ws&path=/vless/&host=ov-germany1.09vpn.com&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20karing
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20karing
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20karing
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=tls&sni=uae.unixzone.us&fp=&type=ws&path=/&host=uae.unixzone.us&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%AA%20karing
-vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?security=none&fp=&type=ws&path=/Telegram-XV2ry2?ed%3D2048&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&packetEncoding=xudp&encryption=none#%F0%9F%87%B8%F0%9F%87%AC%20karing
-vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?security=tls&sni=www.gov.se&fp=&type=ws&path=/&host=sdf23g-billowing-moon-348e.mzm468gc.workers.dev&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20karing
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?security=none&fp=&type=ws&path=/platform128&host=platform128.halalkhor.info&packetEncoding=xudp&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20karing
-vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?security=none&fp=&type=ws&path=/vless/&host=SC-TheNetherlands2.09vpn.com&packetEncoding=xudp&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20karing
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?security=tls&sni=ov-france1.09vpn.com&fp=&type=ws&path=/vless/&host=ov-france1.09vpn.com&packetEncoding=xudp&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20karing
-vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?security=tls&sni=sinavm2.soft10.ir&alpn=http/1.1&fp=unsafe&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20karing
+ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@15.204.246.107:8888?#🇺🇸 karing
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080?#karing
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881?#🇺🇸 karing
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#karing
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=edge&alpn=http%2F1.1&type=grpc#karing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999?#karing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999?#🇺🇸 karing
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERGQVx1RDgzQ1x1RERGOCBrYXJpbmciLA0KICAiYWRkIjogIjE2Ny44OC42My40NyIsDQogICJwb3J0IjogIjEyNzAiLA0KICAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInhtZmhscHkuY29tIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiIsDQogICJpbnNlY3VyZSI6ICIwIiwNCiAgInZjbiI6ICIiLA0KICAicGNzIjogIiINCn0=
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZHRrc3hoeWRqYmprZzB3@198.100.154.175:8080?#🇨🇦 karing
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080?#🇨🇦 karing
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#🇸🇪 karing
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=firefox&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#🇩🇪 karing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999?#🇬🇧 karing
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d&type=tcp&headerType=none#karing
+vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&security=reality&sni=www.samsung.com&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&sid=fced7dc1d1f38b1e&type=xhttp&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&mode=auto#karing
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#🇸🇪 karing
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.14.247:443?#🇩🇪 karing
+vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&security=reality&sni=www.samsung.com&fp=firefox&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&sid=fced7dc1d1f38b1e&type=xhttp&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&mode=auto#karing
+vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&security=reality&sni=www.samsung.com&fp=chrome&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&sid=fced7dc1d1f38b1e&spx=%2F&type=xhttp&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&mode=auto#🇳🇱 karing
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.169:443?#🇩🇪 karing
+vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=de3.global-cdn.org&fp=firefox&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&sid=f7d0420b8ab26060&type=tcp&headerType=none#🇩🇪 karing
